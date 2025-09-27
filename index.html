@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>دهاليز | قرارك يحسم الحقيقة</title>
+  <link rel="stylesheet" href="style.css?v=3" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap" rel="stylesheet">
+  <script defer src="script.js?v=3"></script>
+</head>
+<body>
+  <header class="top">
+    <div class="logo">⚖️</div>
+    <div class="tape">⚠️ خط تحذير — مسرح جريمة ⚠️</div>
+  </header>
+
+  <main class="wrap">
+    <h1>مرحبًا بك في <span>دهاليز</span></h1>
+    <p class="lead">من هو الجاني؟ اختر اسمًا واحدًا فقط ثم اضغط <strong>تأكيد الاختيار</strong>.</p>
+
+    <form id="suspectsForm" class="list">
+      <label class="option">
+        <input type="radio" name="suspect" value="sara">
+        <span class="name">سارة يسري</span>
+        <span class="why">خلافات عاطفية/مهنية ورسائل متوترة.</span>
+      </label>
+      <label class="option">
+        <input type="radio" name="suspect" value="adham">
+        <span class="name">أدهم الحربي</span>
+        <span class="why">مرافق فني؛ تواجد بالكواليس وقت الواقعة.</span>
+      </label>
+      <label class="option">
+        <input type="radio" name="suspect" value="yasser">
+        <span class="name">ياسر العامري</span>
+        <span class="why">آثار ضغط مالي؛ رسائل واتساب مُلزمة.</span>
+      </label>
+      <label class="option">
+        <input type="radio" name="suspect" value="mohannad">
+        <span class="name">مهند خالد</span>
+        <span class="why">مدير ومنسق؛ خلافات إنتاجية و"وعود" غير مشروطة.</span>
+      </label>
+      <label class="option">
+        <input type="radio" name="suspect" value="hat">
+        <span class="name">صاحب القبعة السوداء</span>
+        <span class="why">ظهر بالفيديو قرب الممر الجانبي.</span>
+      </label>
+
+      <div class="actions">
+        <button type="button" id="confirmBtn" class="btn primary">تأكيد الاختيار</button>
+        <button type="reset" class="btn ghost">محاولة جديدة</button>
+      </div>
+    </form>
+
+    <section id="result" class="result" hidden></section>
+  </main>
+
+  <footer class="foot">
+    <div class="tape tape-bottom">⚠️ لا تعبر — تحقيق جارٍ ⚠️</div>
+  </footer>
+</body>
+</html>
